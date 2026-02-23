@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Algoritmos de Cadenas en Lenguajes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Algoritmos de Manejo de Cadenas en Diferentes Lenguajes</h1>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="cadenas.html">Cadenas</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="lenguajes.html">Lenguajes</a>
+    <a href="ejemplos.html">Ejemplos</a>
+    <a href="referencias.html">Referencias</a>
+    <a href="extra.html">Extra</a>
+</nav>
+
+<div class="container">
+
+    <h2>1. Python</h2>
+    <p>En Python las cadenas son inmutables y pertenecen al tipo <strong>str</strong>.</p>
+    <code>
+texto = "hola mundo"
+print(texto.upper())
+print(len(texto))
+print(texto.replace("hola", "adios"))
+    </code>
+
+    <h2>2. Java</h2>
+    <p>En Java las cadenas pertenecen a la clase <strong>String</strong> y son inmutables.</p>
+    <code>
+String texto = "Hola Mundo";
+System.out.println(texto.length());
+System.out.println(texto.substring(0,4));
+System.out.println(texto.replace("Mundo", "Java"));
+    </code>
+
+    <h2>3. C++</h2>
+    <p>En C++ se utiliza la biblioteca &lt;string&gt; para trabajar con cadenas.</p>
+    <code>
+#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+string texto = "Hola Mundo";
+cout << texto.length() << endl;
+cout << texto.substr(0,4) << endl;
+    </code>
+
+    <h2>4. JavaScript</h2>
+    <p>En JavaScript las cadenas son objetos del tipo String.</p>
+    <code>
+let texto = "Hola Mundo";
+console.log(texto.length);
+console.log(texto.slice(0,4));
+console.log(texto.replace("Mundo", "JS"));
+    </code>
+
+    <h2>5. PHP</h2>
+    <p>En PHP se utilizan funciones específicas para manipular cadenas.</p>
+    <code>
+$texto = "Hola Mundo";
+echo strlen($texto);
+echo str_replace("Mundo", "PHP", $texto);
+    </code>
+
+    <h2>6. C#</h2>
+    <p>En C# las cadenas pertenecen a la clase String del framework .NET.</p>
+    <code>
+string texto = "Hola Mundo";
+Console.WriteLine(texto.Length);
+Console.WriteLine(texto.Substring(0,4));
+Console.WriteLine(texto.Replace("Mundo", "C#"));
+    </code>
+
+</div>
+
+<footer>
+    Página elaborada por: Nombre del estudiante
+</footer>
+
+</body>
+</html>

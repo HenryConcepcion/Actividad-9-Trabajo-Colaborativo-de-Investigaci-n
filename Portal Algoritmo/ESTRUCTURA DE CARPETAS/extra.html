@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Algoritmos Avanzados de Cadenas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Algoritmos Avanzados de Manejo de Cadenas</h1>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="cadenas.html">Cadenas</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="lenguajes.html">Lenguajes</a>
+    <a href="ejemplos.html">Ejemplos</a>
+    <a href="referencias.html">Referencias</a>
+    <a href="extra.html">Extra</a>
+</nav>
+
+<div class="container">
+
+    <h2>1. Algoritmo KMP (Knuth-Morris-Pratt)</h2>
+
+    <p>
+        El algoritmo KMP es un algoritmo eficiente para la búsqueda de patrones
+        dentro de un texto. Fue desarrollado por Donald Knuth, Vaughan Pratt
+        y James H. Morris.
+    </p>
+
+    <h3>¿Qué hace?</h3>
+    <p>
+        Busca una subcadena (patrón) dentro de una cadena principal (texto)
+        evitando comparaciones innecesarias.
+    </p>
+
+    <h3>Ventaja</h3>
+    <p>
+        No retrocede en el texto, lo que lo hace mucho más eficiente que el método
+        de búsqueda tradicional.
+    </p>
+
+    <h3>Complejidad Temporal</h3>
+    <p>
+        O(n + m) <br>
+        n = tamaño del texto <br>
+        m = tamaño del patrón
+    </p>
+
+    <h3>Idea Principal</h3>
+    <p>
+        Construye una tabla llamada LPS (Longest Prefix Suffix) que permite
+        reutilizar información previamente comparada.
+    </p>
+
+    <hr>
+
+    <h2>2. Algoritmo Boyer-Moore</h2>
+
+    <p>
+        El algoritmo Boyer-Moore es otro algoritmo eficiente para búsqueda de
+        cadenas, considerado uno de los más rápidos en la práctica.
+    </p>
+
+    <h3>¿Qué hace?</h3>
+    <p>
+        Compara el patrón de derecha a izquierda y utiliza reglas de salto
+        para avanzar varias posiciones cuando ocurre una falla.
+    </p>
+
+    <h3>Ventajas</h3>
+    <ul>
+        <li>Muy eficiente en textos largos.</li>
+        <li>Reduce considerablemente el número de comparaciones.</li>
+    </ul>
+
+    <h3>Complejidad Temporal</h3>
+    <p>
+        Mejor caso: O(n / m) <br>
+        Peor caso: O(n * m) <br>
+        Promedio: Muy eficiente en la práctica.
+    </p>
+
+    <hr>
+
+    <h2>3. Importancia de los Algoritmos de Cadenas</h2>
+
+    <p>
+        Los algoritmos de manejo de cadenas son fundamentales en:
+    </p>
+
+    <ul>
+        <li>Motores de búsqueda</li>
+        <li>Procesamiento de texto</li>
+        <li>Compiladores</li>
+        <li>Inteligencia Artificial</li>
+        <li>Validación de datos</li>
+    </ul>
+
+    <p>
+        Sin estos algoritmos, aplicaciones como buscadores web,
+        editores de texto y sistemas de análisis de datos no funcionarían
+        de manera eficiente.
+    </p>
+
+</div>
+
+<footer>
+    Página elaborada por: Nombre del estudiante
+</footer>
+
+</body>
+</html>
